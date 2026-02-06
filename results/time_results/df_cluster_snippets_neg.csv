@@ -1,0 +1,145 @@
+pair,side,cluster_rank,doc_id,cosine,seed,snippet_anchor,essay_text,window_span_start,window_span_end
+BPD vs CONTROL,−d,1,34,0.6603649523981664,czas,"No kompletnie jest mi przykro jak o tym myślę, że jak siedziałem w tym domu i tylko rano włączyć wyłączyć komputer i za bardzo.
+
+Sensu w ten czas nie widziałem.
+
+",REDACTED,2596,2603
+BPD vs CONTROL,−d,1,23,0.621226425132386,czas,"No na przestrzeni czasu w sensie w ogóle od początku mojego czasu tak jakby.
+
+",REDACTED,6155,6162
+BPD vs CONTROL,−d,1,33,0.6190627416077001,przeszłość,"W sensie, że przeszłość z teraźniejszością i teraźniejszość z przyszłością, że one wszystkie by były w takiej relacji wtedy?
+
+",REDACTED,275,282
+BPD vs CONTROL,−d,1,39,0.6158109110310781,potem,"Ok.
+
+Dobra dobra, to skupmy się może na treści, a potem może jak coś opowiem i sobie przypomnę, albo coś mnie natchnie do tego.",REDACTED,461,468
+BPD vs CONTROL,−d,1,41,0.6148400919767151,teraz,"No i w zasadzie teraz myślę o sobie, że.
+
+",REDACTED,8791,8798
+BPD vs CONTROL,−d,1,32,0.6137138198428203,potem,"To ma duże znaczenie, potem w relacji z tymi ludźmi z wcześniejszego życia.
+
+",REDACTED,7474,7481
+BPD vs CONTROL,−d,1,35,0.598720348229364,czas,"No ale oczywiście.
+
+Z perspektywy czasu to rozumiem, bo ja po prostu byłam strasznie znaczy.",REDACTED,5420,5427
+BPD vs CONTROL,−d,1,30,0.5911485642397278,teraz,W jakiś sposób teraz sobie to odbudowuje?,REDACTED,9352,9359
+BPD vs CONTROL,−d,1,26,0.5802686749075687,teraz,"Jego jakby sposobem nauczania było takie podcinanie skrzydeł. W sensie teraz to rozumiem, ale nadal uważam, że to nie jest dobre, żeby w ludziach jakby rozwój zapędzać właśnie takim wjeżdżaniem na psychikę, to to ja nadal uważam, że to to nie jest okej.
+
+",REDACTED,4867,4874
+BPD vs CONTROL,−d,1,41,0.5746125173294745,przyszłość,"O pieniądze, powiedzmy, nie, więc to jest takie typowe raczej wyobrażenie przyszłości.
+
+Tak, jasne, ja mam nadzieję, że o to chodziło i że o to chodziło.",REDACTED,9251,9258
+BPD vs CONTROL,−d,1,25,0.5729640562710179,zawsze,"Nawiązałem żadnych sposób.
+
+Zawsze.
+
+No nigdy nie mogłem powiedzieć, że miałem źle w życiu w domu, a powiem przez rodziców kwestia tego typu, że ze względu na moje młodsze siostry, które wymagały dużo większej uwagi w życiu i pomocy.
+
+",REDACTED,6879,6886
+BPD vs CONTROL,−d,1,28,0.5697387748616114,potem,"Jednak to było miejsce, które funkcjonowało na zupełnie innych zasadach i potem jak przenosiłem te zasady z treningów i walki do szkoły, no to.
+
+",REDACTED,1711,1718
+BPD vs CONTROL,−d,1,41,0.5527752603356884,tydzień,"Nie, i to było tak, wiesz, to była kwestia tygodnia, że po tygodniu jakby zmieniłem zdanie i ogólnie ja chyba jej dużą przykrość sprawiłem, bo no nie chciała ze mną gadać, rozmawiać nic totalnie, a później się okazało, że w klasach siedem, osiem ona przyszła do naszej szkoły, bo jakby nasza szkoła, trójka w Luboniu, jakby stworzyła takie wiesz profile klas nie.
+
+",REDACTED,5230,5237
+BPD vs CONTROL,−d,1,40,0.5501782276456748,teraz,"Ale dużo mi to dało. Teraz w kontekście widzę, że gdyby nie to to, może, nie żebym się nie dostała, ale nie nie przychodziłoby mi to tak łatwo, jeśli chodzi o rękę, więc bardzo się cieszę, że moja mama wtedy mi.
+
+",REDACTED,3434,3441
+BPD vs CONTROL,−d,1,28,0.5496643486571042,teraźniejszość,"Akurat myślę, że przyszłość jest taka dwojaka myślę, że ta relacja teraźniejszości i przeszłości bardziej w taki sposób można ją zerojedynkowo potraktować, że to, ile to zajmuje miejsca w mojej głowie.",REDACTED,288,295
+BPD vs CONTROL,−d,1,35,0.5486575023302667,teraz,"Nie kiedyś to był najważniejszy ten atrybut, a teraz mam inne atrybuty nie, stetoskop.
+
+",REDACTED,1435,1442
+BPD vs CONTROL,−d,1,34,0.5290129875751188,czas,"Pamiętam, że w ten czas to ja marudziłem nie chciało mi się do tej szkoły chodzić natomiast z perspektywy czasu no to oczywiście cały czas nie, ale.
+
+Wtedy to mi się wydawało, że to takie tam obowiązki niefajne, tak samo jak się zaczął ten fortepian już w formie zajęć plus teoria.",REDACTED,1470,1477
+BPD vs CONTROL,−d,1,31,0.5271064831379633,czas,"To znaczy wiesz, jakby z perspektywy czasu to to, to wiadomo, że się trochę zabliźnia.
+
+",REDACTED,2553,2560
+BPD vs CONTROL,−d,1,41,0.5261248024723602,czas,"Ja to uważam tak z perspektywy czasu, że że to było.
+
+",REDACTED,6857,6864
+BPD vs CONTROL,−d,1,29,0.5198253942894072,teraz,"Dobrze się czuję sam ze sobą. Może teraz z perspektywy czasu patrzę, że chyba zazdrościłam, bo nie potrafiłam jej, nie potrafię żyć bez ludzi, bez kontaktów społecznych, bez takich rzeczy, a on to potrafił i ja chyba zazdrościłam, bo ja nie potrafię też odpoczywać sama.
+
+",REDACTED,6572,6579
+BPD vs CONTROL,−d,1,39,0.5195306736311935,teraz,"Co by miało dla mnie znaczenie na teraz. Na pewno zawsze szybko jadłem rzeczy, zawsze szybko jadłem zupy, więc zawsze najszybciej kończyłem.
+
+",REDACTED,618,625
+BPD vs CONTROL,−d,1,28,0.515296897813012,przeszłość,"Akurat myślę, że przyszłość jest taka dwojaka myślę, że ta relacja teraźniejszości i przeszłości bardziej w taki sposób można ją zerojedynkowo potraktować, że to, ile to zajmuje miejsca w mojej głowie.",REDACTED,290,297
+BPD vs CONTROL,−d,1,38,0.5117064071900751,zawsze,"Tak samo moi znajomi zawsze go opisywali, że jest bardzo fajny i tak, że może jest taki luźny. Moi rodzice zawsze mieli takie podejście na przykład do moich znajomych, że oni, już mówię tutaj jak jesteśmy starsi, nie tam jak miałam tam 13 lat, ale wiesz, byliśmy dorośli, no to moi rodzice stwierdzili, że no już są tak często nas w domu, że mogą mówić do nich po prostu na ty, bo to bez sensu.
+
+",REDACTED,4440,4447
+BPD vs CONTROL,−d,1,31,0.5110044861069498,teraz,"Takie miałam dzieciństwo, że samej by mnie nie puścili na to jezioro, nie. I tak teraz z perspektywy czasu to to sobie w ogóle tego nie wyobrażam, że mogliby mnie puścić nad to jezioro.",REDACTED,2691,2698
+BPD vs CONTROL,−d,1,31,0.5051644716891066,czas,"I tak teraz z perspektywy czasu to to sobie w ogóle tego nie wyobrażam, że mogliby mnie puścić nad to jezioro.",REDACTED,2694,2701
+BPD vs CONTROL,−d,1,32,0.4977528876350114,potem,"No, więc więc to był też taki czas, gdzie jedną z takich rzeczy, którą chciałem już wcześniej, miałem plan, żeby coś takiego zrobić to udało mi się.
+
+Chciałoby się potem oczywiście inne rzeczy się wydarzyły.
+
+",REDACTED,4860,4867
+BPD vs CONTROL,−d,1,28,0.4937838135086289,czas,"Trochę traktuję te czasy na sposób tego, jak pracuje moja głowa.
+
+",REDACTED,437,444
+BPD vs CONTROL,−d,1,34,0.4924119568753685,zawsze,"Kolejnictwo od strony takiej technicznej i od najróżniejszych nie no jako dzieciak, no to zawsze tam o pojedziemy, będzie fajnie.
+
+",REDACTED,4782,4789
+BPD vs CONTROL,−d,1,39,0.4913980071854726,czas,"No i teraz teraz z perspektywy czasu się po prostu mi ta wypomina i się z tego śmiejemy, ale na tamten moment to był poważny problem.",REDACTED,1412,1419
+BPD vs CONTROL,−d,1,32,0.490934092437378,wcześnie,"Dopiero się pojawiła gdzieś tam około siedemnastego roku jako obowiązkowy przedmiot, a wcześniej była jako przedmiot taki fakultatywny.",REDACTED,8385,8392
+BPD vs CONTROL,−d,1,39,0.4893986256642785,teraz,"I mnie to na tyle przeszkadzało, że potrafiłem być wredny dla niej dlatego, że na przykład nie chce włączyć tego komputera. No i teraz teraz z perspektywy czasu się po prostu mi ta wypomina i się z tego śmiejemy, ale na tamten moment to był poważny problem.",REDACTED,1408,1415
+BPD vs CONTROL,−d,1,35,0.4889001525569372,czas,"No i przyszłość to jest ten największy, bo zakładam, że jakby z czasem tego doświadczenia będzie jeszcze więcej, no może to będzie narcystyczne co powiem, ale też jakby jako lekarz ma się wysoką pozycję społeczną, więc jakby ten to jest kolejna wartość dodana do do tego okręgu, że on jest jeszcze większy niż gdy teraz, gdy Jestem studentką.
+
+",REDACTED,124,131
+BPD vs CONTROL,−d,1,39,0.4865403199492679,teraz,"No i teraz teraz z perspektywy czasu się po prostu mi ta wypomina i się z tego śmiejemy, ale na tamten moment to był poważny problem.",REDACTED,1409,1416
+BPD vs CONTROL,−d,1,37,0.4864475138885687,teraźniejszość,"No to raczej wyszła tak po prostu, że przeszłość na teraźniejszość przyszłość, czyli tak, że tak powiem.
+
+",REDACTED,315,322
+BPD vs CONTROL,−d,1,25,0.4862090984705839,teraz,"No i ciężkich czasów, jeśli chodzi o mechanikę samochodową, bo to jest dosyć teraz taki nurt przemysłu, który się bardzo szybko zmienia i trzyma się bardzo szybko dostosowywać, a nie zawsze są do tego pieniądze i możliwości.
+
+",REDACTED,2775,2782
+BPD vs CONTROL,−d,1,27,0.4858883769267668,potem,"No i w sumie miałem też taki w tym czasie ciężki dosyć okres, bo.
+
+Moi rodzice gdzieś tam byli też tam w separacji, potem w zasadzie mieszkaliśmy, że tak powiem na raty, mieszkałem przykładowo rok tam z mamą, z tatą i z rodzeństwem, potem znowu gdzieś tam mieszkałem, trochę z tatą, trochę z mamą, więc tak trochę trochę, że tak powiem, byłem rzucany, ale o generalnie jakoś się potem ustabilizowało, że stwierdziłem, że że że jednak gdzieś tam.
+
+",REDACTED,675,682
+BPD vs CONTROL,−d,1,36,0.4838552368762809,teraz,"Myślę, że wszystkich decyzji w ogóle jakichkolwiek, no bo każda decyzja, którą podejmę teraz chociażby to, że podejmuje decyzję na temat tego, jakie słowo teraz mówię, ona wpływa na to, co się wydarzy.
+
+",REDACTED,328,335
+BPD vs CONTROL,−d,1,29,0.4831950727208258,potem,"Po Macieju z nikim, nie, nie szukałam nikogo 2 czy 3 lata jakoś tak fakt faktem potem jak już na weekendy Maciej zabiera Leona, to tak, to spotykałam się z kimś na seks, nie, ale to tylko, ale to tylko były weekendy na seks, nie gdzieś tam się z kimś spotkać i to wszystko i w ogóle nigdy nie planowałam, że jeszcze z kimś będę, bo bo nie.",REDACTED,14442,14449
+BPD vs CONTROL,−d,1,39,0.4806853495199138,przeszłość,"Ja też Jestem osobą taką, która naprawdę dużo czasu poświęca na to, żeby.
+
+Teraz sobie wypracować coś, co będzie miała długotrwałe efekty, więc no o przyszłości też myślę dużo, a przeszłość nie jest może jakimś takim, no jest najmniejszym okręgiem, więc no to jak mogę to szybko wytłumaczyć, że jednak się na tym staram nie skupiać, ale to jest coś, co mnie wykształtowało w dużym stopniu, więc też na pewno dużo mnie nauczyło, ale staram się o tym tak dużo nie myśleć, dlatego dużej wagi to do tego nie przykładam, po prostu i nie rozpamiętuję różnych rzeczy.
+
+Przeszłość jest w teraźniejszości, dlatego, że po prostu była więc wszystko, co w niej to się działo no to mnie ukształtowało, więc jest po prostu w środku.
+
+",REDACTED,151,158
+BPD vs CONTROL,−d,1,40,0.4776620333584814,jutro,"Jedno było wczoraj, a drugie jest jutro, ale też ja chyba trochę bardziej myślałam o perspektywie jutra.
+
+Teraz tak myślę, nie wiem, czy słusznie, myślałam jako przyszłość o bardzo jakimś tam wiesz, dłuższym okresie czasu niż o jutro.",REDACTED,397,404
+BPD vs CONTROL,−d,1,37,0.4752289250077524,często,"Przeszłość jest dla mnie jakby najmniejsza, bo ja Jestem też taką osobą, która bardzo szybko się regeneruje z różnych rzeczy, więc często mam tak, że zostawiam ze sobą to, co było.",REDACTED,112,119
+BPD vs CONTROL,−d,1,24,0.473360650005376,przeszłość,"Są właśnie przez doświadczenia z przeszłości.
+
+Teraźniejszość to jest takie.
+
+",REDACTED,61,68
+BPD vs CONTROL,−d,1,26,0.4726060798779175,często,"I potem też myślę, że to wpływało na zrozumienie też wśród rówieśników, bo bardzo często analizowałam jakieś zachowania.",REDACTED,2240,2247
+BPD vs CONTROL,−d,1,31,0.4725022063505025,potem,"No raz to była taka okropna właśnie sytuacja, potem też takiego sobie znalazła, właściwie kolegę, za którego wyszła za mąż i ma z nim córkę.
+
+",REDACTED,7300,7307
+BPD vs CONTROL,−d,1,37,0.4682254989675057,przyszłość,"No to raczej wyszła tak po prostu, że przeszłość na teraźniejszość przyszłość, czyli tak, że tak powiem.
+
+",REDACTED,316,323
+BPD vs CONTROL,−d,1,34,0.4680553210750018,teraz,"Będzie tak, mi też się wiele razy mentalność zmieniała wcześniej.
+
+Z perspektywy teraz to widzę tam nieraz też.
+
+",REDACTED,3520,3527
+BPD vs CONTROL,−d,1,39,0.4677975382296975,teraźniejszość,"Przeszłość jest w teraźniejszości, dlatego, że po prostu była więc wszystko, co w niej to się działo no to mnie ukształtowało, więc jest po prostu w środku.
+
+",REDACTED,154,161
+BPD vs CONTROL,−d,1,23,0.4663612400452813,potem,"Ale tak, tak mi się wydaje, że żeby odznaczyć trochę, że, że ja miałam dużo jakiś takich sytuacji, które potem bardzo na mnie wywarły wpływ na moją teraźniejszość i że one tak trochę ciążyły, znaczy wpływ to podejrzewam, że zaznaczyłam bardziej tym, że ta przeszłość się tak.
+
+",REDACTED,528,535
+BPD vs CONTROL,−d,1,31,0.4654020678464451,przyszłość,"A tutaj trochę zachodzi na siebie, nachodzi, okej, trochę na siebie nachodzi, aczkolwiek tam przyszłość to tak sobie wyobrażam, że generalnie rzecz biorąc między Bogiem a prawdą, to ja jej sobie nie wyobrażam.
+
+",REDACTED,1317,1324
+BPD vs CONTROL,−d,1,26,0.4643756898144799,potem,"Myślę, że tak i że się zmienia cały czas, to bym powiedziała, że z każdym dniem budzę się z inną myślą o sobie na pewno było dużo myśli na przykład właśnie kiedyś, że albo właśnie sposób w sytuacja w różnych, że niewystarczalna gdzieś byłam w jakiejś w jakiejś sferze, ale no też mówię, to się przeplatało z tym, że potem były jakieś sytuacje typu wygrane, konkursy, jakieś dla mnie ważne i to też właśnie na mnie działo motywująco bardzo.
+
+",REDACTED,5869,5876

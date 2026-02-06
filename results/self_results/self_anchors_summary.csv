@@ -1,0 +1,2 @@
+n_total_texts,n_kept,n_dropped,anchors_per_kept_mean,anchors_per_kept_median,window_tokens,sif_a,abtt_m
+62,62,0,535.7903225806451,483.5,3,0.001,1

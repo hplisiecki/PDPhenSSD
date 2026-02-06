@@ -1,0 +1,17 @@
+{
+  "MODEL_PATH": "D:\\resources\\NLP\\PL\\nkjp+wiki-lemmas-all-300-cbow-hs.txt\\nkjp+wiki-lemmas-all-300-cbow-hs.kv",
+  "DATA_PATH": "<REDACTED>",
+  "TEXT_COL": "text",
+  "TYPE_COL": "type",
+  "WINDOW_TOKENS": 3,
+  "SIF_A": 0.001,
+  "ABTT_M": 1,
+  "N_PERM": 5000,
+  "RANDOM_SEED": 13,
+  "RESTRICT_VOCAB": 50000,
+  "TOPN_NEIGHBORS": 100,
+  "CLUST_K_FIXED": null,
+  "CLUST_K_MIN": 2,
+  "CLUST_K_MAX": 5,
+  "NOTE": "This pack reproduces embedding-space analyses without transcripts. Text-derived outputs (snippets, spaCy parsing, lemma sequences) are not included."
+}

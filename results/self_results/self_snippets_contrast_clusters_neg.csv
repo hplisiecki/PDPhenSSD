@@ -1,0 +1,163 @@
+pair,side,cluster_rank,doc_id,cosine,seed,snippet_anchor,essay_text,window_span_start,window_span_end
+BPD vs CONTROL,−d,1,28,0.7271682595432256,potraktowałam,"Jak jakby to jest umiejscowione, ale przyszłość bardziej potraktowałam jako koncepcję tego z jednej strony to zajmuje dużo w mojej głowie, ale to koło jest takie duże to jest mimo wszystko w jakiś sposób nieokreślone.
+
+",REDACTED,326,333
+BPD vs CONTROL,−d,1,25,0.6420118947087285,chcieć być,"No była to raczej kwestia tego, że nie chciałem tego elementu właśnie ćwiczenia, tego zmuszania się do tego, bo zatraciłem tą przyjemność w tym wszystkim.",REDACTED,6320,6327
+BPD vs CONTROL,−d,1,40,0.6411635846629445,my,"Jestem ciekawa jak ktoś kończy studia magisterskie i tak naprawdę jego edukacja, czyli ten taka nas ważniejszych aspektów, jaka nam towarzyszy od dzieciństwa.
+
+",REDACTED,5918,5925
+BPD vs CONTROL,−d,1,41,0.6370585410900895,powiedzmy,"Ok, rozumiem, że te takie rozdziały takie powiedzmy no w zasadzie tak etapy takiego życia, nie, że tam coś takiego przełomowego się wydarzy, to powiedzmy, że to będzie nowy rozdział, coś w tym stylu teraz tak pomyślałem.
+
+",REDACTED,524,531
+BPD vs CONTROL,−d,1,28,0.6363837307962339,nasz,"Uważam, że jesteśmy zwierzętami, że to, co nam i kieruje nam się tylko wydaje, że to jest kwestia naszej woli, ale to po prostu jest kwestia naszej zwierzęcej natury.
+
+",REDACTED,10637,10644
+BPD vs CONTROL,−d,1,29,0.6259321432479048,ja,"Aha, bo ja mam też zasadę. Ja Maciejowi powiedziałam, że ja nie oglądam filmów porno, mnie to brzydzi, nie lubię w związku czegoś takiego.",REDACTED,12647,12654
+BPD vs CONTROL,−d,1,28,0.625312938749002,zagłębiać być,"Nie czytam filozofii, nie zagłębiałem się w takie tematy.
+
+",REDACTED,8399,8406
+BPD vs CONTROL,−d,1,35,0.6253101848244789,uważać,"Teraz podchodzę w ogóle do takiego rodzaju myślenia i uważam, że nawet jeśli ktoś myśli o sobie pozytywnie i ma jakby wysokie poczucie własnej wartości.
+
+",REDACTED,9141,9148
+BPD vs CONTROL,−d,1,39,0.624319451404259,pamiętać,"Robiliśmy też formę i pamiętam, że na na studiach mieliśmy oboje bardzo, bardzo dobrze rozbudowane te sylwetki, byliśmy mega dumni z nich i poświęcaliśmy bardzo dużo czasu na to i.
+
+W pewnym momencie pamiętam, że tak już pod koniec mi się to trochę przejadło, bo trzymanie tak na wysokim poziomie tego takiego lifestylu.",REDACTED,4574,4581
+BPD vs CONTROL,−d,1,29,0.6202169728773695,nasz,"I to jest to, że nasz system jest taki, że ja nie Jestem w stanie.",REDACTED,16681,16688
+BPD vs CONTROL,−d,1,28,0.6182689198243466,mój,"O to, co jest twoją filozofią, a o to, co było moją filozofią to właśnie ta filozofia takiego, takiej nieustępliwości, bezwzględności.
+
+",REDACTED,3166,3173
+BPD vs CONTROL,−d,1,41,0.6178157736556039,powiedzmy,"Tak i w zasadzie to powiedzmy, zamknijmy taki okres 1-3 ja bym to nazwał.
+
+",REDACTED,3720,3727
+BPD vs CONTROL,−d,1,29,0.6169980714783179,mieć,"Aha, bo ja mam też zasadę.",REDACTED,12643,12650
+BPD vs CONTROL,−d,1,27,0.6169678152124735,przebywać być,"Właśnie cieszyłam się, że w końcu właśnie zmieniam otoczenie, bo no całą szkołę podstawową i gimnazjum to w zasadzie przebywałem otaczałem się tymi samymi ludźmi i tak w sumie no cieszyłem się, że w końcu gdzieś tam będzie ktoś totalnie nowy, że po prostu nie będę, nie będę znał nikogo, tylko gdzieś tam wszystko, że tak powiem, takie budowanie jakichś tam relacji, znajomości będę zaczynał od nowa, no i.
+
+I gdzieś tam.
+
+",REDACTED,2241,2248
+BPD vs CONTROL,−d,1,24,0.6110867129287121,wiedzieć,"A tak totalnie właśnie w dzieciństwie mega nie miałam wartości siebie była na zerowym poziomie, no może troszkę wyżej.
+
+ Nie wiem w zasadzie, kiedy się pojawiło to, że zaczęłam siebie doceniać, może w momencie, kiedy zaczęłam być bardziej świadoma.
+
+",REDACTED,3891,3898
+BPD vs CONTROL,−d,1,28,0.6101457600813464,robić być,"I właśnie chciałem sprawdzić, to jak, miałem w końcu okazję, żeby wypróbować tą filozofię i to robiłem.
+
+ No i to doprowadziło do.
+
+Tego, że po prostu ją skrzywdziłem, że pogrywałem z jej emocjami, robiłem dokładnie te same schematy, które robiły te osoby, które poprzednio stosowały to wobec mnie, tylko, że jeszcze czerpałem z tego korzyści.",REDACTED,7827,7834
+BPD vs CONTROL,−d,1,41,0.6095072364504134,robić,"Kurczę, chciałbym się komuś spodobać w tym sensie, że dla kogoś to się robiło, a później zdałem sobie sprawę, że kurczę.
+
+ Ja nie robię tego w zasadzie dla kogoś, tylko ja się sam się dobrze czuję, że coś robię ze swoim życiem ambitnego, że wiesz, siłka, uczę się i że to jest takie fajne, że czujesz własną wartość, nie i powiedzmy, powiedzmy, że ten etap taki, gdzie człowiek się bardziej wziął za siebie, to ja bym właśnie nazwał ten rozdział, że takie poznanie własnej wartości i umiejętność życia samym ze sobą, o.
+
+Poznawanie własnej wartości i umiejętność życia samemu ze sobą.
+
+",REDACTED,7107,7114
+BPD vs CONTROL,−d,1,40,0.6074218108768668,my,"Jestem ciekawa jak ktoś kończy studia magisterskie i tak naprawdę jego edukacja, czyli ten taka nas ważniejszych aspektów, jaka nam towarzyszy od dzieciństwa.
+
+",REDACTED,5923,5930
+BPD vs CONTROL,−d,1,28,0.6072650904990549,ja,"I no i to pozwoliło mi usystematyzować wiele kwestii, które chciałem odwiedzić.
+
+",REDACTED,10365,10372
+BPD vs CONTROL,−d,1,23,0.607259052605506,mieć,"No no, tak, zdecydowanie.
+
+ Mam milion koncepcji ogólne, no mam milion takich rzeczy, że nie wiem na przykład.
+
+",REDACTED,6579,6586
+BPD vs CONTROL,−d,1,35,0.6026295344932706,mój,"Cieszę się, to znaczy, że zasób mojego słownictwa nie jest ubogi.
+
+",REDACTED,508,515
+BPD vs CONTROL,−d,1,41,0.6025746970178008,ja,"Ten drugi rozdział to już takie świadome życie.
+
+ Ja tak w zasadzie pamiętam swoje życie.
+
+",REDACTED,1140,1147
+BPD vs CONTROL,−d,1,36,0.6004251875583321,mieć,"Chociaż byłam w stanie określić jakie mam cechy albo zasoby, ale miałam takie poczucie, że najważniejsze jest to, że po prostu czuję się sobą.
+
+",REDACTED,4496,4503
+BPD vs CONTROL,−d,1,30,0.595224877681265,nasz,"Na studiach w sumie nie jest to może problem, bo dużo studentów uczelni technicznych bardzo chla, tym bardziej, że nasza uczelnia miała system punktowy.
+
+",REDACTED,3471,3478
+BPD vs CONTROL,−d,1,37,0.5919333570524926,mój,"Na szczęście mówię, ja mam też coś takiego. Właśnie ten mój realizm sytuacji też jakby wychodzi na wierzch, że ja sobie zadaję proste pytanie, czy ja z tą osobą na pewno się widzę za 10 lat na przykład i ja wiem, że to jest takie, że to trudno sobie tak wyobrazić, ale jak ja moja odpowiedź od razu brzmi nie, to.
+
+",REDACTED,7172,7179
+BPD vs CONTROL,−d,1,23,0.59155922711283,być,"I że że ja nie wiem jaka Jestem w ogóle, że nie mam pojęcia jaka Jestem i że mam totalny mess w głowie z tego powodu, no i potem na studiach.
+
+",REDACTED,6352,6359
+BPD vs CONTROL,−d,1,39,0.5895040156290066,robiliśmy,"Mega mega duży stres, potem też te pierwsze miesiące były takie, że się mega staraliśmy, chodziliśmy na wszystkie wykłady, na zajęcia, no i też przez to, że z nim mieszkałem, no to dalej ćwiczyliśmy. Robiliśmy też formę i pamiętam, że na na studiach mieliśmy oboje bardzo, bardzo dobrze rozbudowane te sylwetki, byliśmy mega dumni z nich i poświęcaliśmy bardzo dużo czasu na to i.
+
+W pewnym momencie pamiętam, że tak już pod koniec mi się to trochę przejadło, bo trzymanie tak na wysokim poziomie tego takiego lifestylu.",REDACTED,4570,4577
+BPD vs CONTROL,−d,1,35,0.5865861497368878,mój,"No to też by pewnie mieli obawy, no bo to jest jakby jeszcze coś tam wyżej niż oni osiągnęli, więc myślę, że rozumiesz mój sposób myślenia.",REDACTED,3869,3876
+BPD vs CONTROL,−d,1,29,0.5865800245740223,pojechać być,"Ale rzeczywiście bardzo religijni są i oni tam tego gościa znali od kogoś i on tam leczył nie wiem, jakimś tam generalnie zdrowymi specyfikami. Tam pojechałam, to tam facet, wtedy ten facet nam powiedział, jak czekałyśmy z Olą na korytarzu, że po co do niego wyszliśmy, że my jesteśmy 2 osobami w jednej duszy.
+
+",REDACTED,12363,12370
+BPD vs CONTROL,−d,1,28,0.5858697553999017,ja,"I tego, co w ogóle rzeczywistość dla mnie, czy jest dla mnie rzeczywistość, jako rozumienie tego.
+
+",REDACTED,3382,3389
+BPD vs CONTROL,−d,1,28,0.5842202520739617,czytać,"Więc do tego momentu w ogóle się w to nie bawię, to teraz raczej po prostu staram się mieć swoje przemyślenia. Nie czytam filozofii, nie zagłębiałem się w takie tematy.
+
+",REDACTED,8395,8402
+BPD vs CONTROL,−d,1,23,0.5829288476041107,mieć,"I że że ja nie wiem jaka Jestem w ogóle, że nie mam pojęcia jaka Jestem i że mam totalny mess w głowie z tego powodu, no i potem na studiach.
+
+",REDACTED,6349,6356
+BPD vs CONTROL,−d,1,30,0.5824285557047808,wiedzieć być,"Więc bardzo mocno żeśmy sobie pomagali, no tylko, że nie wiedzieliśmy jakie założenie ma góra, szefostwo, my wszyscy byliśmy, no no gówniarzami każdy z nas.
+
+30 lat.
+
+",REDACTED,7172,7179
+BPD vs CONTROL,−d,1,30,0.5820623921721773,powiedzmy,"Ten pije ta sobie nie radzi, dzieciaki na to patrzą, no taki taka sztampa nie, taki powiedzmy taki powiedzmy jakiś tam schemat tamtego okresu.
+
+",REDACTED,1139,1146
+BPD vs CONTROL,−d,1,39,0.5810074417879394,mieć,"Niezbyt nam się to podobało, bo zaczął picia dużo alkoholu samemu, dosyć mocno mu psychika zaczęła podupadać i miał właśnie problemy.
+
+ Nie mam pojęcia za bardzo, w sensie on mi nie mówił, ale ciężko to nawet zdefiniować i nie wchodząc za bardzo w jego profil psychologiczny, to myślę, że jego introwertyzm z bardzo mu przeszkadzał w jego życiu, bo nie chciał, żeby tak było, a nie umiał się otworzyć na ludzi.
+
+",REDACTED,5922,5929
+BPD vs CONTROL,−d,1,35,0.5800154712058948,wiedzieć,"Wiesz, jako człowiek, że dorasta i zwiększa swoje wymiary to jest jedno, ale też chodzi o jakieś takie, nie wiem kompetencje społeczne zdolności, nie wiem poznawczo życiowe.
+
+",REDACTED,44,51
+BPD vs CONTROL,−d,1,26,0.5779048846389063,wiedzieć,"Nie mam pojęcia, nie wiem jakie studia, więc to w ogóle wszystko może się zmienić jeszcze mówię nie.",REDACTED,6782,6789
+BPD vs CONTROL,−d,1,40,0.5769031129676211,mieć,"Ale sobie myślę, że to nie jest tak, że coś mnie omija, czy.
+
+Jestem jakaś spóźniona przez to, co mamtak w głowie, tylko po prostu rzeczy przyjdą w swoim czasie i i trzeba na nie cierpliwie czekać. Tak taką mam filozofię trochę życia, że.
+
+To, że sobie planujemy coś i nam to nie wychodzi, to to nie znaczy, że jesteśmy beznadziejni, tylko.
+
+",REDACTED,4924,4931
+BPD vs CONTROL,−d,1,25,0.5755340016475009,mój,"Fakt faktem do listopada gdzieś tam, do jakiś pierwszych kolokwiów innych rzeczy zweryfikował ten kierunek moją wiedzę matematyczną przede wszystkim.
+
+",REDACTED,2030,2037
+BPD vs CONTROL,−d,1,40,0.5724771695541886,ja,"Bo to była taka zmiana o 360 °, bo.
+
+Oprócz rzeczywistości, to zmieniłam szkołę, mieszkanie, może koleżanki, to nie było jakieś takie super ważny element, bo ja.
+
+Pamiętam 2 z okresu przedszkola, a potem już miałam.
+
+",REDACTED,1582,1589
+BPD vs CONTROL,−d,1,32,0.5713285660770455,nasz,"No samo istnienie, nie, jest fascynujące i w takim aspekcie globalnym i w takim aspekcie naszej planety.
+
+",REDACTED,11373,11380
+BPD vs CONTROL,−d,1,26,0.5711384741688297,wiedzieć,"To na pewno właśnie to mnie tak zdemotywowało pamiętam w tamtym czasie do tego, ale na szczęście miałam też zajęcia z prywatną panią od śpiewu i ona właśnie miała totalnie inne podejście i gdybym mogła faktycznie, bo teraz już nie śpiewam tak, że w sensie śpiewam, ale nie chodzę do żadnego właśnie nauczyciela, chciałam i chcę w sumie nadal, ale.
+
+I nie było okazji i właśnie też nie wiem jak z kwestią taką pieniężną, bo jednak bursa, to wszystko kosztuje bardzo mnie i też nie chcę, nawet nie pytam rodziców, może by się zgodzili.",REDACTED,4983,4990
+BPD vs CONTROL,−d,1,28,0.5708612779142297,mieć być,"I bardzo zaciekawił mnie tym podejściem. Miałem takie dobra, za dużo dawałam przestrzeni, tam nie wyszło.",REDACTED,6725,6732
+BPD vs CONTROL,−d,1,28,0.5707046021037244,ja,"I tego, co w ogóle rzeczywistość dla mnie, czy jest dla mnie rzeczywistość, jako rozumienie tego.
+
+",REDACTED,3377,3384
+BPD vs CONTROL,−d,1,26,0.5674664507596107,mój,"Myślę, że na pewno właśnie wiem, czego właśnie tak za bardzo nie dotknęłam, może tej sfery tych moich zainteresowań tak do końca, ona też dużą rolę właśnie odgrywała i właśnie na pewno śpiew, bo to od dzieciaka było moje hobby.",REDACTED,4793,4800
+BPD vs CONTROL,−d,1,25,0.5666849567448264,ja,"W tym aspekcie zawodowym Jestem bardzo zadowolony z tej pracy, bo ja zasadniczo.
+
+",REDACTED,3301,3308
+BPD vs CONTROL,−d,1,27,0.5659417078462184,wychodzieć,"Doradzić, jakoś tam mnie ukierunkować, bo no tak tak ludzie twierdzą, ja też wychodzę z tego założenia, że generalnie głupi nie Jestem i że trochę szkoda, że nic nie zrobiłem w tym kierunku.",REDACTED,2811,2818
+BPD vs CONTROL,−d,1,35,0.5649945292950629,mieć,"Jakby co ja jeszcze robiłam we własnym zakresie, żeby tam poprawić technikę, kondycję, nie wiem, wytrzymałość i tak dalej, no to naprawdę bardzo duże poświęcenie. A ja mam ogólnie tendencję do tego, żeby się fiksować.
+
+",REDACTED,2165,2172
+BPD vs CONTROL,−d,1,41,0.5612243248678994,przejąć być,"No i babcia zawsze mówi, że to, że ja to jak jej ten Stefciu jestem taki, że dosłownie wszystkie cechy takie przejąłem po nim.
+
+",REDACTED,835,842
+BPD vs CONTROL,−d,1,36,0.5595012119547786,chcieć by być,"Także no.
+
+W takim praktycznym kontekście.
+
+ Chciałabym, żeby moja przyszłość była po pierwsze, pełna takich nowych doświadczeń nowej wiedzy, chciałabym się przez całe życie uczyć.
+
+",REDACTED,4729,4736
